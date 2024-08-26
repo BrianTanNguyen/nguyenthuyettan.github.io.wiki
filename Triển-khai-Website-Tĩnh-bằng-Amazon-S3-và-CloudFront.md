@@ -1,14 +1,17 @@
 Triển khai Website Tĩnh bằng Amazon S3 và CloudFront
+
 Mục tiêu của Workshop
 Trong workshop này, bạn sẽ học cách triển khai một website tĩnh lên Amazon S3 và sử dụng Amazon CloudFront để tăng tốc độ truy cập toàn cầu. Bạn cũng sẽ tìm hiểu cách cấu hình tên miền tùy chỉnh và sử dụng SSL để đảm bảo an toàn cho website của mình.
 
-Triển khai một website tĩnh (HTML, CSS, JavaScript) lên S3.
-Sử dụng CloudFront để tăng tốc website.
-Thiết lập tên miền tùy chỉnh và SSL cho website (tùy chọn).
+- Triển khai một website tĩnh (HTML, CSS, JavaScript) lên S3.
+- Sử dụng CloudFront để tăng tốc website.
+- Thiết lập tên miền tùy chỉnh và SSL cho website (tùy chọn).
+
 1. Giới thiệu về Amazon S3
 Amazon S3 (Simple Storage Service) là dịch vụ lưu trữ đối tượng trên nền tảng đám mây của AWS. Bạn có thể sử dụng S3 để lưu trữ bất kỳ loại dữ liệu nào, từ các tệp nhỏ như tài liệu văn bản đến các đối tượng lớn như video hoặc hình ảnh chất lượng cao. S3 cung cấp khả năng mở rộng không giới hạn và đảm bảo độ bền dữ liệu với khả năng sao chép dữ liệu trên nhiều khu vực địa lý.
 
 Các khái niệm cơ bản:
+
 Bucket: Đây là một thùng chứa trong S3, nơi bạn có thể lưu trữ các đối tượng (files). Mỗi bucket là duy nhất trong hệ thống toàn cầu của AWS.
 Object: Là đơn vị dữ liệu thực tế được lưu trữ trong bucket. Mỗi object bao gồm dữ liệu và metadata (thông tin liên quan đến dữ liệu).
 Region: Là vị trí địa lý nơi bucket của bạn được lưu trữ. Chọn region gần với khách hàng của bạn để giảm độ trễ khi truy cập.
@@ -17,6 +20,7 @@ Lợi ích khi sử dụng Amazon S3 cho Website Tĩnh
 Chi phí thấp: Bạn chỉ phải trả tiền cho dung lượng lưu trữ và băng thông sử dụng.
 Khả năng mở rộng: S3 có khả năng mở rộng gần như vô hạn, phục vụ hàng triệu yêu cầu cùng một lúc mà không ảnh hưởng đến hiệu suất.
 An toàn: S3 cung cấp nhiều tùy chọn bảo mật như mã hóa dữ liệu và kiểm soát truy cập.
+
 2. Triển khai Website Tĩnh lên S3
 Bước 1: Tạo Bucket trong Amazon S3
 Đăng nhập vào AWS Management Console:
