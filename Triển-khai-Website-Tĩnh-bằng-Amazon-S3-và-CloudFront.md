@@ -12,14 +12,16 @@ Amazon S3 (Simple Storage Service) là dịch vụ lưu trữ đối tượng tr
 
 Các khái niệm cơ bản:
 
-Bucket: Đây là một thùng chứa trong S3, nơi bạn có thể lưu trữ các đối tượng (files). Mỗi bucket là duy nhất trong hệ thống toàn cầu của AWS.
-Object: Là đơn vị dữ liệu thực tế được lưu trữ trong bucket. Mỗi object bao gồm dữ liệu và metadata (thông tin liên quan đến dữ liệu).
-Region: Là vị trí địa lý nơi bucket của bạn được lưu trữ. Chọn region gần với khách hàng của bạn để giảm độ trễ khi truy cập.
+- Bucket: Đây là một thùng chứa trong S3, nơi bạn có thể lưu trữ các đối tượng (files). Mỗi bucket là duy nhất trong hệ thống toàn cầu của AWS.
+- Object: Là đơn vị dữ liệu thực tế được lưu trữ trong bucket. Mỗi object bao gồm dữ liệu và metadata (thông tin liên quan đến dữ liệu).
+- Region: Là vị trí địa lý nơi bucket của bạn được lưu trữ. Chọn region gần với khách hàng của bạn để giảm độ trễ khi truy cập.
+
 Lợi ích khi sử dụng Amazon S3 cho Website Tĩnh
-Đơn giản và dễ sử dụng: Bạn có thể dễ dàng tải lên các file HTML, CSS, JS và lưu trữ chúng trên S3.
-Chi phí thấp: Bạn chỉ phải trả tiền cho dung lượng lưu trữ và băng thông sử dụng.
-Khả năng mở rộng: S3 có khả năng mở rộng gần như vô hạn, phục vụ hàng triệu yêu cầu cùng một lúc mà không ảnh hưởng đến hiệu suất.
-An toàn: S3 cung cấp nhiều tùy chọn bảo mật như mã hóa dữ liệu và kiểm soát truy cập.
+
+- Đơn giản và dễ sử dụng: Bạn có thể dễ dàng tải lên các file HTML, CSS, JS và lưu trữ chúng trên S3.
+- Chi phí thấp: Bạn chỉ phải trả tiền cho dung lượng lưu trữ và băng thông sử dụng.
+- Khả năng mở rộng: S3 có khả năng mở rộng gần như vô hạn, phục vụ hàng triệu yêu cầu cùng một lúc mà không ảnh hưởng đến hiệu suất.
+- An toàn: S3 cung cấp nhiều tùy chọn bảo mật như mã hóa dữ liệu và kiểm soát truy cập.
 
 2. Triển khai Website Tĩnh lên S3
 Bước 1: Tạo Bucket trong Amazon S3
