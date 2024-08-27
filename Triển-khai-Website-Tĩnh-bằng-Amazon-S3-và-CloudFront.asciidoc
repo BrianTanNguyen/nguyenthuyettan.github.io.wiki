@@ -1,4 +1,4 @@
-Triển khai Website Tĩnh bằng Amazon S3 và CloudFront
+++Triển khai Website Tĩnh bằng Amazon S3 và CloudFront
 
 Mục tiêu của Workshop
 Trong workshop này, bạn sẽ học cách triển khai một website tĩnh lên Amazon S3 và sử dụng Amazon CloudFront để tăng tốc độ truy cập toàn cầu. Bạn cũng sẽ tìm hiểu cách cấu hình tên miền tùy chỉnh và sử dụng SSL để đảm bảo an toàn cho website của mình.
