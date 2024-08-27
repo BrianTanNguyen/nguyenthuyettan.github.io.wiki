@@ -8,13 +8,13 @@ Trong workshop này, bạn sẽ học cách triển khai một website tĩnh lê
 - Thiết lập tên miền tùy chỉnh và SSL cho website (tùy chọn).
 
 1. Giới thiệu về Amazon S3
-Amazon S3 (Simple Storage Service) là dịch vụ lưu trữ đối tượng trên nền tảng đám mây của AWS. Bạn có thể sử dụng S3 để lưu trữ bất kỳ loại dữ liệu nào, từ các tệp nhỏ như tài liệu văn bản đến các đối tượng lớn như video hoặc hình ảnh chất lượng cao. S3 cung cấp khả năng mở rộng không giới hạn và đảm bảo độ bền dữ liệu với khả năng sao chép dữ liệu trên nhiều khu vực địa lý.
+**Amazon S3** (Simple Storage Service) là dịch vụ lưu trữ đối tượng trên nền tảng đám mây của AWS. Bạn có thể sử dụng S3 để lưu trữ bất kỳ loại dữ liệu nào, từ các tệp nhỏ như tài liệu văn bản đến các đối tượng lớn như video hoặc hình ảnh chất lượng cao. S3 cung cấp khả năng mở rộng không giới hạn và đảm bảo độ bền dữ liệu với khả năng sao chép dữ liệu trên nhiều khu vực địa lý.
 
 Các khái niệm cơ bản:
 
-- Bucket: Đây là một thùng chứa trong S3, nơi bạn có thể lưu trữ các đối tượng (files). Mỗi bucket là duy nhất trong hệ thống toàn cầu của AWS.
-- Object: Là đơn vị dữ liệu thực tế được lưu trữ trong bucket. Mỗi object bao gồm dữ liệu và metadata (thông tin liên quan đến dữ liệu).
-- Region: Là vị trí địa lý nơi bucket của bạn được lưu trữ. Chọn region gần với khách hàng của bạn để giảm độ trễ khi truy cập.
+- **Bucket**: Đây là một thùng chứa trong S3, nơi bạn có thể lưu trữ các đối tượng (files). Mỗi bucket là duy nhất trong hệ thống toàn cầu của AWS.
+- **Object**: Là đơn vị dữ liệu thực tế được lưu trữ trong bucket. Mỗi object bao gồm dữ liệu và metadata (thông tin liên quan đến dữ liệu).
+- **Region**: Là vị trí địa lý nơi bucket của bạn được lưu trữ. Chọn region gần với khách hàng của bạn để giảm độ trễ khi truy cập.
 
 Lợi ích khi sử dụng Amazon S3 cho Website Tĩnh
 
@@ -25,7 +25,7 @@ Lợi ích khi sử dụng Amazon S3 cho Website Tĩnh
 
 2. Triển khai Website Tĩnh lên S3
 Bước 1: Tạo Bucket trong Amazon S3
-Đăng nhập vào AWS Management Console:
+Đăng nhập vào **AWS Management Console**:
 
 Mở trình duyệt và đăng nhập vào tài khoản AWS của bạn.
 
@@ -40,7 +40,7 @@ Chọn Region gần với người dùng mục tiêu của bạn nhất để t�
 
 Cấu hình quyền truy cập:
 
-Trong phần Block Public Access settings for this bucket, bỏ chọn tùy chọn Block all public access. Điều này cho phép mọi người truy cập vào website của bạn.
+Trong phần **Block Public Access settings** for this bucket, bỏ chọn tùy chọn Block all public access. Điều này cho phép mọi người truy cập vào website của bạn.
 AWS sẽ yêu cầu bạn xác nhận rằng bạn muốn cho phép truy cập công khai vào bucket của mình. Đảm bảo rằng bạn hiểu các rủi ro bảo mật trước khi tiếp tục.
 
 
@@ -62,6 +62,7 @@ Kéo và thả hoặc chọn thủ công các file HTML, CSS, JavaScript của w
 
 Để người dùng có thể truy cập website của bạn, các file phải được đặt quyền công khai.
 Chọn từng file, đi tới Permissions, và chọn Make public. Bạn cũng có thể thiết lập quyền truy cập công khai trong quá trình tải lên bằng cách chọn tùy chọn tương ứng.
+
 Bước 3: Cấu hình Bucket thành Website tĩnh
 
 Bật tính năng "Static website hosting":
