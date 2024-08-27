@@ -24,6 +24,7 @@ Lợi ích khi sử dụng Amazon S3 cho Website Tĩnh
 - An toàn: S3 cung cấp nhiều tùy chọn bảo mật như mã hóa dữ liệu và kiểm soát truy cập.
 
 2. Triển khai Website Tĩnh lên S3
+
 Bước 1: Tạo Bucket trong Amazon S3
 Đăng nhập vào **AWS Management Console**:
 
