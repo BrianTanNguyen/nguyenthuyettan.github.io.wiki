@@ -28,7 +28,9 @@ Bước 1: Tạo Bucket trong Amazon S3
 Đăng nhập vào AWS Management Console:
 
 Mở trình duyệt và đăng nhập vào tài khoản AWS của bạn.
+
 Trong AWS Management Console, tìm kiếm dịch vụ S3.
+
 Tạo một bucket mới:
 
 Chọn Create bucket.
@@ -45,6 +47,7 @@ AWS sẽ yêu cầu bạn xác nhận rằng bạn muốn cho phép truy cập c
 Tạo bucket:
 
 Sau khi hoàn tất các tùy chọn, chọn Create bucket. Bucket của bạn bây giờ đã sẵn sàng để sử dụng.
+
 Bước 2: Tải lên các file của website tĩnh
 Chọn bucket vừa tạo:
 
@@ -60,6 +63,7 @@ Kéo và thả hoặc chọn thủ công các file HTML, CSS, JavaScript của w
 Để người dùng có thể truy cập website của bạn, các file phải được đặt quyền công khai.
 Chọn từng file, đi tới Permissions, và chọn Make public. Bạn cũng có thể thiết lập quyền truy cập công khai trong quá trình tải lên bằng cách chọn tùy chọn tương ứng.
 Bước 3: Cấu hình Bucket thành Website tĩnh
+
 Bật tính năng "Static website hosting":
 
 Trong bucket của bạn, chọn tab Properties.
@@ -75,6 +79,7 @@ Lưu ý:
 Website của bạn hiện đã có thể truy cập được từ bất kỳ đâu trên thế giới thông qua URL mà S3 cung cấp. Tuy nhiên, để cải thiện tốc độ tải trang và khả năng phục vụ người dùng toàn cầu, bạn nên sử dụng Amazon CloudFront.
 
 3. Sử dụng CloudFront để Tăng Tốc Website
+
 Bước 1: Tạo CloudFront Distribution
 Amazon CloudFront là một dịch vụ phân phối nội dung (CDN) giúp cung cấp nội dung web một cách nhanh chóng cho người dùng trên toàn thế giới. Nó hoạt động bằng cách phân phối nội dung từ các edge locations gần người dùng nhất.
 
@@ -117,9 +122,11 @@ Sau khi hoàn tất, website của bạn sẽ hỗ trợ HTTPS, tăng cường b
 Nếu bạn muốn sử dụng một tên miền tùy chỉnh (ví dụ: [www.example.com](http://www.example.com/)) thay vì URL mặc định của S3 hoặc CloudFront, bạn có thể thực hiện theo các bước sau:
 
 Bước 1: Mua tên miền (nếu chưa có)
+
 Sử dụng Amazon Route 53:
 Mở Route 53 trong AWS Management Console.
 Chọn Domains và chọn Register Domain để mua một tên miền mới.
+
 Bước 2: Cấu hình DNS
 Tạo một DNS record:
 
@@ -130,6 +137,7 @@ Liên kết tên miền với CloudFront:
 
 Trong CloudFront Distribution, vào tab General và chọn Edit.
 Trong phần Alternate Domain Names (CNAMEs), nhập tên miền của bạn.
+
 Bước 3: Kiểm tra và hoàn tất
 Kiểm tra kết nối:
 
