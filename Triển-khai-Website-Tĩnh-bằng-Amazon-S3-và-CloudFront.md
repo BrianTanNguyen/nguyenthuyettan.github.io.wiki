@@ -35,7 +35,7 @@ Trong AWS Management Console, tìm kiếm dịch vụ S3.
 Tạo một bucket mới:
 
 Chọn Create bucket.
-https://drive.google.com/file/d/1N4HPKYBZu01BTMdkwTulSaHDe_3g2i0x/view?usp=drive_link
+![](https://drive.google.com/file/d/1N4HPKYBZu01BTMdkwTulSaHDe_3g2i0x/view?usp=drive_link)
 
 Trong phần Bucket name, nhập tên bucket của bạn. Tên này phải là duy nhất trong toàn bộ hệ thống S3.
 Chọn Region gần với người dùng mục tiêu của bạn nhất để tối ưu hóa tốc độ tải trang.
